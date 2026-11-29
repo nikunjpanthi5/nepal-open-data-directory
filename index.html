@@ -225,6 +225,7 @@
     let activeCategory='all';
     const categoryNames={agriculture:'Agriculture',demographics:'People & demographics',economics:'Economics',education:'Education',healthcare:'Health',climate:'Climate', 'disaster-management':'Disaster risk',geospatial:'Geospatial',government:'Government',tourism:'Tourism','ai-ml-nlp':'AI, ML & language'};
     const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const accessLabel=v=>{const x=String(v||'').toLowerCase();if(x.includes('restricted access'))return 'Restricted access';if(x.includes('public-use'))return 'Public-use terms';if(x.includes('no licence')||x.includes('no open reuse'))return 'Licence not stated';if(x.includes('copyright'))return 'Copyright applies';if(x.includes('check')||x.includes('consult'))return 'Check source terms';return 'Terms not stated';};
     function render(){
       const q=search.value.trim().toLowerCase();
       const fmt=formatFilter.value;
@@ -239,7 +240,7 @@
       empty.style.display=rows.length?'none':'block';
       list.innerHTML=rows.map(d=>{
         const category=categoryNames[d.category]||d.category;
-        return '<article class="dataset"><div><h3>'+esc(d.title)+'</h3><p>'+esc(d.description)+'</p><div class="dataset-meta"><span class="tag category-tag">'+esc(category)+'</span><span class="tag">'+esc(d.publisher)+'</span>'+(d.temporal_coverage?'<span class="tag">'+esc(d.temporal_coverage)+'</span>':'')+(d.format?'<span class="tag">'+esc(d.format)+'</span>':'')+'<span class="tag">Access: '+esc(d.license||'Not stated')+'</span></div></div><div class="dataset-side"><a class="source-link" href="'+esc(d.source_url)+'" target="_blank" rel="noopener noreferrer">View source ↗</a><span class="verified">Checked '+esc(d.last_verified||'')+'</span></div></article>';
+        return '<article class="dataset"><div><h3>'+esc(d.title)+'</h3><p>'+esc(d.description)+'</p><div class="dataset-meta"><span class="tag category-tag">'+esc(category)+'</span><span class="tag">'+esc(d.publisher)+'</span>'+(d.temporal_coverage?'<span class="tag">'+esc(d.temporal_coverage)+'</span>':'')+(d.format?'<span class="tag">'+esc(d.format)+'</span>':'')+'<span class="tag">Access: '+esc(accessLabel(d.license))+'</span></div></div><div class="dataset-side"><a class="source-link" href="'+esc(d.source_url)+'" target="_blank" rel="noopener noreferrer">View source ↗</a><span class="verified">Checked '+esc(d.last_verified||'')+'</span></div></article>';
       }).join('');
     }
     categoryButtons.forEach(btn=>btn.addEventListener('click',()=>{
