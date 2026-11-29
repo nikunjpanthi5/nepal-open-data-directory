@@ -19,17 +19,30 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Nepal Open Data Directory",
-    "alternateName": "Nepal Data Directory",
-    "url": "https://data.nikunjapanthi.com.np/",
-    "description": "A community-maintained directory of Nepal-related datasets, APIs and research data resources.",
-    "inLanguage": "en",
-    "publisher": {
-      "@type": "Person",
-      "name": "Nikunja Panthi",
-      "url": "https://github.com/nikunjpanthi5"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://data.nikunjapanthi.com.np/#organization",
+        "name": "Nepal Open Data Directory",
+        "url": "https://data.nikunjapanthi.com.np/",
+        "description": "A community-maintained directory helping people discover datasets, APIs and research resources about Nepal.",
+        "sameAs": [
+          "https://github.com/nikunjpanthi5/nepal-open-data-directory"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://data.nikunjapanthi.com.np/#website",
+        "name": "Nepal Open Data Directory",
+        "alternateName": "Nepal Data Directory",
+        "url": "https://data.nikunjapanthi.com.np/",
+        "description": "A community-maintained directory of Nepal-related datasets, APIs and research data resources.",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://data.nikunjapanthi.com.np/#organization"
+        }
+      }
+    ]
   }
   </script>
   <title>Nepal Open Data Directory — Discover data about Nepal</title>
