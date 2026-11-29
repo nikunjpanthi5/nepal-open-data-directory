@@ -4,13 +4,13 @@
     "title": "National Population and Housing Census 2021",
     "category": "demographics",
     "publisher": "National Statistics Office (NSO)",
-    "description": "Official census tables covering population, households, age, sex, literacy, migration, housing and other demographic indicators.",
-    "geographic_coverage": "National, province, district and local levels (varies by table)",
+    "description": "National census tables on population, households, age, sex, literacy, migration, housing and community characteristics. Public aggregate tables are available through the NSO Data Portal; the catalogue lists census microdata as internal-use only.",
+    "geographic_coverage": "National, ecological belt, urban and rural, province, district, municipality and ward",
     "temporal_coverage": "2021",
     "format": "CSV, PDF",
-    "source_url": "https://data.nsonepal.gov.np/dataset/population-census-2021",
-    "download_url": "https://censusresults.nsonepal.gov.np/downloads/census-dataset",
-    "license": "Unknown",
+    "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/124",
+    "download_url": "https://data.nsonepal.gov.np/organization/population",
+    "license": "No License Provided",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Population analysis",
@@ -18,20 +18,20 @@
       "Local-level planning",
       "Migration and education research"
     ],
-    "access_status": "Unknown",
-    "access_notes": "No open reuse licence was confirmed in the reviewed metadata. Check the publisher's terms before reuse."
+    "access_status": "Public tables",
+    "access_notes": "NSO's microdata catalogue says census microdata is for internal use only. Aggregate tabulations are separately published on the NSO Data Portal. The portal lists no reuse licence; do not assume permission to redistribute."
   },
   {
     "id": "nso-agriculture-census-2021-22",
     "title": "National Sample Census of Agriculture 2021/22",
     "category": "agriculture",
     "publisher": "National Statistics Office (NSO)",
-    "description": "Agricultural holdings, land area, parcels, crop areas, land use, livestock and poultry statistics, with tables at several geographic levels.",
+    "description": "National Sample Census of Agriculture 2021/22 tables on agricultural holdings, land area, parcels, crop areas, land use, livestock and poultry. The NSO Data Portal lists downloadable CSV tables and a national report.",
     "geographic_coverage": "National, province, district and municipality (varies by table)",
     "temporal_coverage": "2021/22",
     "format": "CSV, PDF",
     "source_url": "https://data.nsonepal.gov.np/en/dataset/national-sample-census-of-agriculture-2022",
-    "license": "Unknown",
+    "license": "No License Provided",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Agricultural productivity research",
@@ -39,20 +39,20 @@
       "Livestock statistics",
       "Food-system planning"
     ],
-    "access_status": "Unknown",
-    "access_notes": "The source page did not state a reuse licence in the reviewed metadata."
+    "access_status": "Public tables",
+    "access_notes": "The NSO Data Portal lists public CSV tables and a PDF report but provides no reuse licence. The microdata catalogue says microdata can be purchased from NSO premises under the Statistical Regulations 2023."
   },
   {
     "id": "nso-economic-census-2018",
     "title": "National Economic Census 2018",
     "category": "economics",
     "publisher": "National Statistics Office (NSO; formerly CBS)",
-    "description": "Establishment-level aggregate tables on business counts, employment and economic activities across Nepal.",
+    "description": "National Economic Census 2018 aggregate tables on establishments, employment and economic activities, including CSV, XLSX and PDF resources published by NSO.",
     "geographic_coverage": "National, province, district and ward (varies by table)",
     "temporal_coverage": "2018",
     "format": "CSV, XLSX, PDF",
     "source_url": "https://data.nsonepal.gov.np/en/dataset/nepal-economic-census-2018",
-    "license": "Unknown",
+    "license": "No License Provided",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Business demography",
@@ -60,15 +60,15 @@
       "Employment research",
       "Industry mapping"
     ],
-    "access_status": "Unknown",
-    "access_notes": "The source page did not state a reuse licence in the reviewed metadata."
+    "access_status": "Public tables",
+    "access_notes": "The NSO Data Portal lists 62 downloadable resources and states 'No License Provided'. The NADA catalogue separately describes anonymized microdata as public-use; follow its citation and use conditions. Public access does not establish an open reuse licence."
   },
   {
     "id": "nso-national-accounts-2023-24",
     "title": "National Accounts of Nepal 2023/24",
     "category": "economics",
     "publisher": "National Statistics Office (NSO)",
-    "description": "National report containing GDP by production, expenditure and income approaches, GNI, disposable income, savings, quarterly accounts and provincial GDP estimates.",
+    "description": "National Accounts of Nepal 2023/24 report covering GDP by production, expenditure and income approaches, GNI, disposable income, savings, quarterly accounts and provincial GDP estimates.",
     "geographic_coverage": "National and provincial",
     "temporal_coverage": "Fiscal year 2023/24; historical series included",
     "format": "PDF report",
@@ -82,7 +82,7 @@
       "Economic forecasting"
     ],
     "access_status": "Public report",
-    "access_notes": "Copyright notice is present; no open reuse licence was identified. Check publisher terms before reuse."
+    "access_notes": "The NSO national report is publicly accessible as a PDF. The report carries a copyright notice; no open reuse licence was identified. Cite the NSO and check permission before reproducing material."
   },
   {
     "id": "nso-living-standards-survey-2022-23",
@@ -90,7 +90,7 @@
     "category": "economics",
     "publisher": "National Statistics Office (NSO)",
     "description": "Household welfare survey covering consumption, income, poverty, education, health, employment, migration, agriculture, remittances and access to services.",
-    "geographic_coverage": "National; consult survey documentation for sampling domains",
+    "geographic_coverage": "National, province, urban-rural and 15 survey domains",
     "temporal_coverage": "July 2022–June 2023",
     "format": "Microdata and PDF documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/149",
@@ -103,14 +103,14 @@
       "Labour and education research"
     ],
     "access_status": "Restricted",
-    "access_notes": "The catalogue record describes access at NSO premises for statistical or research purposes and prohibits redistribution."
+    "access_notes": "The anonymized public-use dataset is available from NSO premises for statistical and research purposes only. Redistribution or sale is prohibited without written NSO permission; users must report aggregated results, cite NSO and send NSO a copy of publications."
   },
   {
     "id": "nso-education-institution-survey-2023-24",
     "title": "Nepal Education Institution Survey 2023–2024",
     "category": "education",
     "publisher": "National Statistics Office (NSO)",
-    "description": "Survey of non-government educational institutions, covering institutional characteristics, enrolment, employment, infrastructure and financial performance.",
+    "description": "Survey of non-government pre-primary, basic, secondary, technical-vocational and higher-education institutions, covering institutional characteristics, enrolment, employment, infrastructure and financial performance.",
     "geographic_coverage": "National and provincial",
     "temporal_coverage": "Reference year FY 2080/81",
     "format": "Anonymized microdata and PDF documentation",
@@ -124,17 +124,17 @@
       "Education workforce analysis"
     ],
     "access_status": "Public-use",
-    "access_notes": "The catalogue describes anonymized public-use data; follow the NSO citation and use conditions."
+    "access_notes": "The NSO catalogue says the anonymized dataset is available for public use. Follow the catalogue's citation requirements and confidentiality provisions; no open reuse licence is stated."
   },
   {
     "id": "nso-mics-2024-25",
     "title": "Nepal Multiple Indicator Cluster Survey 2024–25 (Fourth Round)",
     "category": "healthcare",
     "publisher": "National Statistics Office (NSO), with UNICEF",
-    "description": "National survey covering child and maternal health, nutrition, education, WASH, child protection, ICT and household living conditions.",
+    "description": "National MICS7 survey covering household conditions, child and maternal health, nutrition, education, WASH, child protection, ICT, mental health and water-quality testing.",
     "geographic_coverage": "National, province, urban and rural",
     "temporal_coverage": "December 2024–May 2025",
-    "format": "Survey microdata and documentation",
+    "format": "Public-use survey microdata and documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/151",
     "license": "Unknown",
     "last_verified": "2026-11-29",
@@ -144,8 +144,8 @@
       "SDG monitoring",
       "WASH and education indicators"
     ],
-    "access_status": "Unknown",
-    "access_notes": "Consult the study catalogue for its current access policy. No blanket open licence is assumed."
+    "access_status": "Public-use",
+    "access_notes": "The NSO catalogue states that the dataset is available to the public online. Personal identifiers are removed; follow NSO/UNICEF citation requirements and confidentiality provisions. No blanket open reuse licence is stated."
   },
   {
     "id": "nso-climate-change-survey-2022",
@@ -165,17 +165,17 @@
       "Climate and livelihoods analysis"
     ],
     "access_status": "Unknown",
-    "access_notes": "Check the study catalogue for data access and reuse terms."
+    "access_notes": "The NSO microdata catalogue lists this study, but its access conditions could not be independently confirmed during this review. Check the study page and contact NSO before assuming microdata access or reuse rights."
   },
   {
     "id": "nso-hotel-restaurant-survey-2023-24",
     "title": "National Hotel and Restaurant Survey 2023–24",
     "category": "tourism",
     "publisher": "National Statistics Office (NSO)",
-    "description": "Official survey record relating to Nepal's hotel and restaurant sector. Consult the study page for detailed scope, variables and data access.",
-    "geographic_coverage": "Nepal; see study documentation",
-    "temporal_coverage": "2023/24",
-    "format": "Survey metadata and documentation; data access per catalogue",
+    "description": "National survey of hotels, restaurants, lodges, resorts, homestays and other accommodation and food-service establishments, covering employment, income, expenditure, assets and business characteristics.",
+    "geographic_coverage": "National and provincial",
+    "temporal_coverage": "Survey 2023/24; reference period FY 2022/23",
+    "format": "Anonymized microdata and PDF documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/150",
     "license": "Unknown",
     "last_verified": "2026-11-29",
@@ -184,18 +184,18 @@
       "Hospitality research",
       "Employment and business studies"
     ],
-    "access_status": "Unknown",
-    "access_notes": "Check the study catalogue for data access and reuse terms."
+    "access_status": "Public-use",
+    "access_notes": "The NSO catalogue says the anonymized dataset is available for public use. Follow its citation requirements and confidentiality provisions; no open reuse licence is stated."
   },
   {
     "id": "nso-commercial-poultry-survey-2024-25",
     "title": "Nepal Commercial Poultry Survey 2024–2025",
     "category": "agriculture",
     "publisher": "National Statistics Office (NSO)",
-    "description": "Official survey record focused on Nepal's commercial poultry sector. Review the catalogue documentation for coverage, variables and access terms.",
-    "geographic_coverage": "Nepal; see study documentation",
-    "temporal_coverage": "2024/25",
-    "format": "Survey metadata and documentation; data access per catalogue",
+    "description": "Survey of commercial poultry farms covering farm operations, employment, poultry numbers, meat and egg production, expenditure, income and value added.",
+    "geographic_coverage": "75 of Nepal's 77 districts; national and provincial estimates",
+    "temporal_coverage": "Survey 2025; reference period 2024/25",
+    "format": "Anonymized public-use microdata and PDF documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/144",
     "license": "Unknown",
     "last_verified": "2026-11-29",
@@ -204,18 +204,18 @@
       "Agricultural enterprise research",
       "Livestock value-chain studies"
     ],
-    "access_status": "Unknown",
-    "access_notes": "Check the study catalogue for data access and reuse terms."
+    "access_status": "Public-use",
+    "access_notes": "The NSO catalogue says the anonymized dataset is available for public use. Cite the survey as required by NSO and respect respondent confidentiality; no open reuse licence is stated."
   },
   {
     "id": "nso-distributive-trade-survey-2022",
     "title": "Nepal Distributive Trade Survey 2022",
     "category": "economics",
     "publisher": "National Statistics Office (NSO)",
-    "description": "Official survey record on distributive trade in Nepal. Consult the study page for the detailed survey scope, variables and access conditions.",
-    "geographic_coverage": "Nepal; see study documentation",
+    "description": "Survey of wholesale, retail and motor-trade establishments, including employment, compensation, operating costs, trade margins, income, capital formation and inventories.",
+    "geographic_coverage": "National and provincial",
     "temporal_coverage": "2022",
-    "format": "Survey microdata and documentation; access per catalogue",
+    "format": "Survey metadata and PDF documentation; microdata not public",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/132",
     "license": "Unknown",
     "last_verified": "2026-11-29",
@@ -224,18 +224,18 @@
       "Business activity research",
       "Distribution-sector studies"
     ],
-    "access_status": "Unknown",
-    "access_notes": "Check the study catalogue for data access and reuse terms."
+    "access_status": "Restricted",
+    "access_notes": "The NSO catalogue explicitly states that the dataset is for internal use only and is not accessible for public use. Do not describe the microdata as publicly downloadable."
   },
   {
     "id": "nso-commercial-livestock-survey-2021",
     "title": "Commercial Livestock Integrated Survey 2021",
     "category": "agriculture",
     "publisher": "Central Bureau of Statistics / Ministry of Agriculture and Livestock Development",
-    "description": "Official survey record concerning commercial livestock in Nepal. Check the catalogue for detailed study documentation and access terms.",
-    "geographic_coverage": "Nepal; see study documentation",
+    "description": "Survey of medium and large commercial livestock farms, covering farm characteristics, livestock, production, expenditure, labour, assets and environmental practices.",
+    "geographic_coverage": "National and provincial",
     "temporal_coverage": "2021",
-    "format": "Survey microdata and documentation; access per catalogue",
+    "format": "Survey metadata and PDF documentation; microdata not currently available",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/111",
     "license": "Unknown",
     "last_verified": "2026-11-29",
@@ -244,15 +244,15 @@
       "Agricultural enterprise research",
       "Animal production studies"
     ],
-    "access_status": "Unknown",
-    "access_notes": "Check the study catalogue for data access and reuse terms."
+    "access_status": "Restricted",
+    "access_notes": "The NSO catalogue states that the microdata was not available at the time its record was prepared and might later be offered as licensed data files. Do not describe it as currently public-use; contact NSO for current status."
   },
   {
     "id": "nso-labour-force-survey-2017-18",
     "title": "Nepal Labour Force Survey 2017/18 — National Report",
     "category": "economics",
-    "publisher": "Central Bureau of Statistics, Government of Nepal; with ILO Nepal",
-    "description": "National report on employment, unemployment, labour underutilization and labour-market indicators, including provincial analysis.",
+    "publisher": "Central Bureau of Statistics (CBS), Government of Nepal; conducted with ILO Nepal; report published by the National Planning Commission",
+    "description": "National report from the third Nepal Labour Force Survey, covering employment, unemployment, labour underutilization and provincial labour-market indicators.",
     "geographic_coverage": "National and provincial",
     "temporal_coverage": "2017/18",
     "format": "PDF report",
