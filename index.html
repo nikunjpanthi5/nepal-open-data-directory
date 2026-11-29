@@ -3,113 +3,253 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102b24">
-  <meta name="description" content="Find Nepal datasets, census data, government statistics, climate data, geospatial resources, Nepali NLP datasets and research APIs in one organized, searchable directory.">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="Find Nepal datasets from official publishers and research institutions. Browse census, agriculture, economy, education, health, climate and other data with source and access information.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Nikunja Panthi">
   <link rel="canonical" href="https://data.nikunjapanthi.com.np/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nepal Open Data Directory">
-  <meta property="og:title" content="Nepal Open Data Directory | Nepal datasets, APIs & research data">
-  <meta property="og:description" content="Discover organized, source-linked datasets about Nepal: census, agriculture, economy, education, health, climate, geospatial data, Nepali NLP and more.">
+  <meta property="og:title" content="Nepal Open Data Directory | Datasets about Nepal">
+  <meta property="og:description" content="A carefully maintained index of Nepal-related datasets, official statistics and research resources.">
   <meta property="og:url" content="https://data.nikunjapanthi.com.np/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Nepal Open Data Directory">
-  <meta name="twitter:description" content="A searchable directory of Nepal-related datasets, APIs and research resources.">
+  <meta name="twitter:description" content="Find source-linked datasets and official statistics about Nepal.">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://data.nikunjapanthi.com.np/#organization",
-        "name": "Nepal Open Data Directory",
-        "url": "https://data.nikunjapanthi.com.np/",
-        "description": "A community-maintained directory helping people discover datasets, APIs and research resources about Nepal.",
-        "sameAs": [
-          "https://github.com/nikunjpanthi5/nepal-open-data-directory"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://data.nikunjapanthi.com.np/#website",
-        "name": "Nepal Open Data Directory",
-        "alternateName": "Nepal Data Directory",
-        "url": "https://data.nikunjapanthi.com.np/",
-        "description": "A community-maintained directory of Nepal-related datasets, APIs and research data resources.",
-        "inLanguage": "en",
-        "publisher": {
-          "@id": "https://data.nikunjapanthi.com.np/#organization"
-        }
-      }
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"Organization","@id":"https://data.nikunjapanthi.com.np/#organization","name":"Nepal Open Data Directory","url":"https://data.nikunjapanthi.com.np/","description":"A community-maintained directory helping people discover datasets, APIs and research resources about Nepal.","sameAs":["https://github.com/nikunjpanthi5/nepal-open-data-directory"]},
+      {"@type":"WebSite","@id":"https://data.nikunjapanthi.com.np/#website","name":"Nepal Open Data Directory","alternateName":"Nepal Data Directory","url":"https://data.nikunjapanthi.com.np/","description":"A community-maintained directory of Nepal-related datasets, APIs and research data resources.","inLanguage":"en","publisher":{"@id":"https://data.nikunjapanthi.com.np/#organization"}}
     ]
   }
   </script>
-  <title>Nepal Open Data Directory — Discover data about Nepal</title>
+  <title>Nepal Open Data Directory — Datasets, statistics and research data</title>
   <style>
-    :root{--ink:#172b25;--muted:#63736c;--green:#174d3b;--green2:#246b50;--lime:#d8f078;--paper:#f7f8f3;--line:#e4e9e1;--white:#fff;--orange:#e98a4a}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    a{color:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
-    .top{background:#102b24;color:#eaf2e8;font-size:13px}.top .wrap{display:flex;justify-content:space-between;gap:18px;padding:11px 0}.top a{color:var(--lime);text-decoration:none}
-    header{background:#102b24;color:white;padding:26px 0 78px;position:relative;overflow:hidden}
-    header:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #ffffff18;border-radius:50%;right:-120px;top:-270px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
-    nav{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
-    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:750;letter-spacing:-.03em}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--lime);color:#173629;font-size:21px}
-    .navlinks{display:flex;gap:25px;font-size:13px;color:#d1ded5}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--lime)}
-    .hero{position:relative;z-index:1;padding-top:74px;max-width:780px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--lime);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--lime);border-radius:50%}
-    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.065em;margin:20px 0 20px;font-weight:780}.hero p{max-width:620px;color:#c2d2c8;font-size:17px;line-height:1.7;margin:0}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:700;font-size:13px;transition:transform .18s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--lime);color:#18372a}.secondary{border:1px solid #ffffff45;color:white}
-    .hero-note{margin-top:25px;color:#a9beb1;font-size:12px}
-    main{padding:0 0 80px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-35px;position:relative;z-index:2}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:19px 22px;box-shadow:0 10px 35px #1b38220a}.stat strong{display:block;font-size:27px;letter-spacing:-.05em}.stat span{font-size:12px;color:var(--muted)}
-    .section{padding-top:68px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:23px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--green2);font-weight:800}.section h2{font-size:clamp(27px,4vw,38px);letter-spacing:-.05em;line-height:1.1;margin:8px 0}.sub{color:var(--muted);margin:0;max-width:620px}
-    .searchbox{display:flex;gap:10px;align-items:center;background:white;border:1px solid var(--line);border-radius:12px;padding:0 15px;width:min(370px,100%);height:48px}.searchbox span{font-size:18px;color:#839189}.searchbox input{border:0;outline:0;width:100%;font:inherit;font-size:13px;background:transparent;color:var(--ink)}
-    .category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.category{background:white;border:1px solid var(--line);border-radius:13px;padding:18px;text-decoration:none;min-height:142px;display:flex;flex-direction:column;transition:.18s}.category:hover{border-color:#a9c4a9;transform:translateY(-3px);box-shadow:0 12px 28px #18372a0b}.cat-icon{font-size:22px;margin-bottom:12px}.category strong{font-size:14px;letter-spacing:-.02em}.category small{color:var(--muted);font-size:12px;line-height:1.45;margin-top:5px}
-    .directory{margin-top:22px;background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}.directory-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:center}.directory-head strong{font-size:15px}.count{font-size:11px;color:var(--muted);background:#f0f4ed;padding:5px 9px;border-radius:20px}
-    .dataset-list{padding:4px 22px}.dataset{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}.dataset:last-child{border:0}.dataset h3{margin:0 0 5px;font-size:15px;letter-spacing:-.02em}.dataset p{margin:0;color:var(--muted);font-size:12px}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.tag{font-size:10px;color:#456454;background:#eef4ed;border-radius:5px;padding:3px 7px}.dataset-link{align-self:center;white-space:nowrap;color:var(--green2);font-weight:700;font-size:12px;text-decoration:none}
-    .empty{padding:34px 22px;text-align:center}.empty .symbol{font-size:27px}.empty strong{display:block;margin:8px 0 4px}.empty p{color:var(--muted);font-size:13px;margin:0 auto 14px;max-width:460px}
-    .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.info-card{border-radius:15px;padding:25px;background:#eaf0e7}.info-card.dark{background:#173e31;color:white}.info-card h3{font-size:20px;letter-spacing:-.04em;margin:8px 0}.info-card p{font-size:13px;color:var(--muted);margin:0 0 17px}.info-card.dark p{color:#c0d2c6}.text-link{font-weight:750;font-size:12px;color:var(--green2);text-decoration:none}.dark .text-link{color:var(--lime)}
-    footer{background:#102b24;color:#c1d0c5;padding:30px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot a{color:var(--lime);text-decoration:none}
-    .no-results{display:none;padding:25px;text-align:center;color:var(--muted);font-size:13px}
-    @media(max-width:850px){.category-grid{grid-template-columns:repeat(3,1fr)}}
-    @media(max-width:620px){.wrap{width:min(100% - 30px,1160px)}.top .wrap{font-size:11px}.navlinks{gap:12px}.navlinks a:nth-child(2){display:none}.hero{padding-top:55px}header{padding-bottom:65px}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:22px}.stat span{font-size:10px}.section{padding-top:52px}.section-head{align-items:start;flex-direction:column}.searchbox{width:100%}.category-grid{grid-template-columns:repeat(2,1fr);gap:9px}.category{padding:14px;min-height:135px}.info-grid{grid-template-columns:1fr}.dataset{align-items:flex-start}.dataset-link{font-size:11px}.foot{align-items:flex-start;flex-direction:column}}
+    :root{--ink:#1d2925;--muted:#66736d;--green:#214f40;--green-dark:#173d32;--green-soft:#edf3ef;--paper:#f7f8f6;--line:#e3e8e4;--white:#fff;--accent:#dce9df}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}
+    button,input,select{font:inherit}
+    .container{width:min(1080px,calc(100% - 40px));margin:0 auto}
+    .site-header{background:#fff;border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:-.025em}
+    .brand-mark{width:34px;height:34px;display:grid;place-items:center;background:var(--green-dark);color:#fff;border-radius:7px;font-size:15px;font-weight:750}
+    .brand-name{font-size:14px}
+    .nav-links{display:flex;align-items:center;gap:26px;font-size:13px;color:#52615a}
+    .nav-links a{text-decoration:none}
+    .nav-links a:hover{color:var(--green)}
+    .nav-links .github{padding:8px 12px;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+    .hero{padding:68px 0 50px;background:#fff}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.75fr);gap:70px;align-items:center}
+    .eyebrow{margin:0 0 15px;color:var(--green);font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+    h1{max-width:680px;margin:0;font-size:clamp(38px,5.2vw,58px);line-height:1.08;letter-spacing:-.055em;font-weight:720}
+    .hero-copy{max-width:610px;margin:20px 0 0;color:#5e6b65;font-size:16px;line-height:1.8}
+    .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border:1px solid var(--green);border-radius:6px;text-decoration:none;font-size:13px;font-weight:650}
+    .button.primary{background:var(--green);color:#fff}
+    .button.secondary{background:#fff;color:var(--green)}
+    .button:hover{filter:brightness(.96)}
+    .principle{padding:22px 23px;border-left:3px solid var(--green);background:#f4f7f4}
+    .principle strong{display:block;font-size:14px;margin-bottom:7px}
+    .principle p{margin:0;color:#5e6b65;font-size:13px;line-height:1.7}
+    .overview{padding:22px 0;border-bottom:1px solid var(--line);background:#fff}
+    .overview-inner{display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+    .metric{display:flex;align-items:baseline;gap:9px}
+    .metric strong{font-size:22px;letter-spacing:-.04em;color:var(--green-dark)}
+    .metric span{font-size:12px;color:var(--muted)}
+    .metric-note{margin-left:auto;color:var(--muted);font-size:12px}
+    main{padding:42px 0 76px}
+    .section-heading{margin-bottom:19px}
+    .section-heading h2{margin:0;font-size:25px;line-height:1.25;letter-spacing:-.04em}
+    .section-heading p{margin:7px 0 0;color:var(--muted);font-size:13px}
+    .category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:43px}
+    .category{display:flex;align-items:center;gap:10px;min-height:47px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#34433c;text-align:left;cursor:pointer;font-size:12px;font-weight:600}
+    .category:hover,.category.active{border-color:#9bb6a4;background:var(--green-soft);color:var(--green-dark)}
+    .category-count{margin-left:auto;color:#849189;font-size:11px;font-weight:500}
+    .directory-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:17px}
+    .directory-heading .section-heading{margin:0}
+    .filters{display:flex;gap:9px;align-items:center}
+    .search{width:min(310px,34vw);height:42px;padding:0 13px;border:1px solid #d8e0da;border-radius:6px;background:#fff;outline:none;font-size:13px}
+    .search:focus,.select:focus{border-color:var(--green);box-shadow:0 0 0 2px #214f4017}
+    .select{height:42px;padding:0 30px 0 11px;border:1px solid #d8e0da;border-radius:6px;background:#fff;color:#45544d;font-size:12px}
+    .results-line{display:flex;justify-content:space-between;gap:15px;padding:11px 14px;border:1px solid var(--line);border-bottom:0;border-radius:7px 7px 0 0;background:#f0f3f0;color:#5c6962;font-size:11px}
+    .dataset-list{border:1px solid var(--line);border-radius:0 0 7px 7px;background:#fff}
+    .dataset{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;padding:20px 17px;border-bottom:1px solid var(--line)}
+    .dataset:last-child{border-bottom:0}
+    .dataset h3{margin:0;font-size:15px;line-height:1.4;letter-spacing:-.02em;font-weight:680}
+    .dataset p{max-width:760px;margin:6px 0 0;color:#647169;font-size:12px;line-height:1.65}
+    .dataset-meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+    .tag{display:inline-flex;align-items:center;padding:3px 7px;border-radius:4px;background:#f1f4f1;color:#53635a;font-size:10px;line-height:1.5}
+    .tag.category-tag{background:var(--green-soft);color:var(--green)}
+    .dataset-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:7px;min-width:112px}
+    .source-link{color:var(--green);font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+    .source-link:hover{text-decoration:underline}
+    .verified{color:#7a877f;font-size:10px;white-space:nowrap}
+    .empty{display:none;padding:36px 18px;text-align:center;color:var(--muted);font-size:13px}
+    .method-note{margin-top:17px;color:#748078;font-size:11px;line-height:1.7}
+    .contribute{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:48px;padding:23px 25px;border:1px solid var(--line);border-radius:7px;background:#fff}
+    .contribute h2{margin:0;font-size:18px;letter-spacing:-.03em}
+    .contribute p{margin:5px 0 0;color:var(--muted);font-size:12px}
+    .contribute .button{white-space:nowrap}
+    footer{padding:24px 0;background:var(--green-dark);color:#dbe5de;font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    footer a{color:#fff;text-decoration:none}
+    button:focus-visible,a:focus-visible{outline:3px solid #8cae9a;outline-offset:2px}
+    @media(max-width:760px){
+      .hero-grid{grid-template-columns:1fr;gap:30px}
+      .principle{max-width:520px}
+      .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .directory-heading{align-items:stretch;flex-direction:column}
+      .filters{width:100%}
+      .search{width:100%;flex:1}
+      .metric-note{margin-left:0;width:100%}
+    }
+    @media(max-width:520px){
+      .container{width:calc(100% - 28px)}
+      .nav{height:62px}
+      .brand-name{font-size:12px}
+      .nav-links{gap:13px;font-size:11px}
+      .nav-links a:nth-child(2){display:none}
+      .nav-links .github{padding:6px 8px}
+      .hero{padding:48px 0 38px}
+      h1{font-size:39px}
+      .hero-copy{font-size:14px}
+      .overview-inner{gap:18px}
+      .metric{gap:6px}
+      .metric strong{font-size:19px}
+      .category-grid{gap:7px}
+      .category{padding:9px;min-height:44px;font-size:11px}
+      .category-count{font-size:10px}
+      .filters{flex-direction:column;align-items:stretch}
+      .search,.select{width:100%}
+      .dataset{grid-template-columns:1fr;gap:13px;padding:16px 13px}
+      .dataset-side{flex-direction:row;justify-content:space-between;align-items:center}
+      .contribute{align-items:flex-start;flex-direction:column;padding:19px}
+      .footer-inner{flex-direction:column}
+    }
   </style>
 </head>
 <body>
-  <div class="top"><div class="wrap"><span>A community-built map of Nepal's data landscape</span><a href="https://github.com/nikunjpanthi5/nepal-open-data-directory">View on GitHub ↗</a></div></div>
-  <header>
-    <div class="wrap">
-      <nav><a class="brand" href="#"><span class="mark">न</span><span>Nepal Open Data Directory</span></a><div class="navlinks"><a href="#explore">Explore</a><a href="#directory">Datasets</a><a href="#contribute">Contribute</a></div></nav>
-      <div class="hero"><div class="eyebrow"><span class="dot"></span> Open knowledge · Nepal</div><h1>Find the data.<br>Build what's next.</h1><p>A carefully organized directory of datasets, APIs and research resources about Nepal. Find the original source, understand the data, and put it to work.</p><div class="actions"><a class="btn primary" href="#explore">Explore categories ↓</a><a class="btn secondary" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/CONTRIBUTING.md">Contribute a resource ↗</a></div><div class="hero-note">We index and describe resources — original data stays with its publisher whenever possible.</div></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="Nepal Open Data Directory home"><span class="brand-mark">N</span><span class="brand-name">Nepal Open Data Directory</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#topics">Topics</a><a href="#directory">Datasets</a><a href="#contribute">Contribute</a>
+        <a class="github" href="https://github.com/nikunjpanthi5/nepal-open-data-directory" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
     </div>
   </header>
-  <main class="wrap">
-    <section class="stats" aria-label="Directory overview"><div class="stat"><strong>11</strong><span>Research and data categories</span></div><div class="stat"><strong id="dataset-total">—</strong><span>Reviewed catalogue entries</span></div><div class="stat"><strong>Open</strong><span>Community contributions welcome</span></div></section>
-    <section class="section" id="explore"><div class="section-head"><div><div class="kicker">Browse by subject</div><h2>Explore Nepal's data</h2><p class="sub">Start with a topic. Each category links to its curated research and dataset discovery page.</p></div></div><div class="category-grid" id="categories">
-      <a class="category" data-name="agriculture crops livestock" href="/datasets/agriculture/"><span class="cat-icon">🌾</span><strong>Agriculture</strong><small>Crops, livestock, land and food systems</small></a>
-      <a class="category" data-name="demographics population census" href="/datasets/demographics/"><span class="cat-icon">👥</span><strong>People &amp; Demographics</strong><small>Census, households and migration</small></a>
-      <a class="category" data-name="economics gdp finance trade" href="/datasets/economics/"><span class="cat-icon">📈</span><strong>Economics</strong><small>GDP, prices, trade and employment</small></a>
-      <a class="category" data-name="education schools universities" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/datasets/education.md"><span class="cat-icon">🎓</span><strong>Education</strong><small>Schools, universities and literacy</small></a>
-      <a class="category" data-name="healthcare health hospitals" href="/datasets/healthcare/"><span class="cat-icon">🏥</span><strong>Healthcare</strong><small>Facilities, services and health indicators</small></a>
-      <a class="category" data-name="climate weather rainfall hydrology" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/datasets/climate.md"><span class="cat-icon">🌦️</span><strong>Climate &amp; Weather</strong><small>Rainfall, temperature and hydrology</small></a>
-      <a class="category" data-name="disaster earthquake flood landslide" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/datasets/disaster-management.md"><span class="cat-icon">⛰️</span><strong>Disaster Management</strong><small>Earthquakes, floods and landslides</small></a>
-      <a class="category" data-name="geospatial gis maps roads" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/datasets/geospatial.md"><span class="cat-icon">🗺️</span><strong>Geospatial</strong><small>Maps, boundaries, roads and GIS</small></a>
-      <a class="category" data-name="government public budget policy" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/datasets/government.md"><span class="cat-icon">🏛️</span><strong>Government</strong><small>Public services, budgets and policies</small></a>
-      <a class="category" data-name="tourism trekking destinations" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/datasets/tourism.md"><span class="cat-icon">🏔️</span><strong>Tourism</strong><small>Visitors, destinations and trekking</small></a>
-      <a class="category" data-name="ai ml nlp nepali language speech text" href="/datasets/ai-ml-nlp/"><span class="cat-icon">🤖</span><strong>AI, ML &amp; Nepali NLP</strong><small>Text, speech, OCR and ML resources</small></a>
-    </div></section>
-    <section class="section" id="directory"><div class="section-head"><div><div class="kicker">Search the catalogue</div><h2>Dataset directory</h2><p class="sub">Search reviewed entries by title, publisher, topic, format or description.</p></div><label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Try “census”, “CSV”, “climate”…" aria-label="Search datasets"></label></div>
-      <div class="directory"><div class="directory-head"><strong>Reviewed resources</strong><span class="count" id="result-count">Loading catalogue…</span></div><div class="dataset-list" id="dataset-list"></div><div class="no-results" id="no-results">No matching resources. Try another keyword or browse the categories above.</div><div class="empty" id="empty-state"><div class="symbol">🧭</div><strong>The catalogue is just getting started.</strong><p>Category pages already provide discovery leads. As resources are checked for source, metadata and licensing, they will appear here automatically.</p><a class="text-link" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/CONTRIBUTING.md">Help add the first reviewed entries ↗</a></div></div>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">An independent, source-first directory</p>
+        <h1>Find useful data about Nepal.</h1>
+        <p class="hero-copy">A practical index of datasets, official statistics and research resources. Search by subject, understand where the data comes from, and follow the link to its original publisher.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#directory">Browse datasets</a>
+          <a class="button secondary" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Suggest a dataset</a>
+        </div>
+      </div>
+      <aside class="principle">
+        <strong>We catalogue data; we do not claim to own it.</strong>
+        <p>Records link to their original source. Access formats and reuse terms are shown as reported by the publisher; an available download is not automatically an open licence.</p>
+      </aside>
+    </div>
+  </section>
+  <section class="overview">
+    <div class="container overview-inner">
+      <div class="metric"><strong id="dataset-total">—</strong><span>catalogue records</span></div>
+      <div class="metric"><strong>11</strong><span>research categories</span></div>
+      <div class="metric"><strong>Source-first</strong><span>original publisher links</span></div>
+      <p class="metric-note">Catalogue checked 29 November 2026</p>
+    </div>
+  </section>
+  <main class="container">
+    <section id="topics">
+      <div class="section-heading">
+        <h2>Browse by topic</h2>
+        <p>Choose a subject to narrow the catalogue.</p>
+      </div>
+      <div class="category-grid" id="category-grid">
+        <button class="category active" type="button" data-category="all">All topics <span class="category-count" id="all-count">—</span></button>
+        <button class="category" type="button" data-category="agriculture">Agriculture <span class="category-count" data-count="agriculture"></span></button>
+        <button class="category" type="button" data-category="demographics">People &amp; demographics <span class="category-count" data-count="demographics"></span></button>
+        <button class="category" type="button" data-category="economics">Economics <span class="category-count" data-count="economics"></span></button>
+        <button class="category" type="button" data-category="education">Education <span class="category-count" data-count="education"></span></button>
+        <button class="category" type="button" data-category="healthcare">Health <span class="category-count" data-count="healthcare"></span></button>
+        <button class="category" type="button" data-category="climate">Climate <span class="category-count" data-count="climate"></span></button>
+        <button class="category" type="button" data-category="disaster-management">Disaster risk <span class="category-count" data-count="disaster-management"></span></button>
+        <button class="category" type="button" data-category="geospatial">Geospatial <span class="category-count" data-count="geospatial"></span></button>
+        <button class="category" type="button" data-category="government">Government <span class="category-count" data-count="government"></span></button>
+        <button class="category" type="button" data-category="tourism">Tourism <span class="category-count" data-count="tourism"></span></button>
+        <button class="category" type="button" data-category="ai-ml-nlp">AI, ML &amp; language <span class="category-count" data-count="ai-ml-nlp"></span></button>
+      </div>
     </section>
-    <section class="section" id="contribute"><div class="info-grid"><div class="info-card"><div class="kicker">For researchers &amp; builders</div><h3>Discover. Verify. Reuse.</h3><p>Every listing aims to point you to the original publisher, describe geographic and time coverage, identify formats, and state the actual reuse terms.</p><a class="text-link" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/tree/main/metadata">Explore machine-readable metadata ↗</a></div><div class="info-card dark"><div class="kicker">Community-powered</div><h3>Know a useful dataset?</h3><p>Help students, researchers and developers find reliable Nepal-related data. Suggest a source, improve a record or contribute code.</p><a class="text-link" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/CONTRIBUTING.md">Read the contribution guide ↗</a></div></div></section>
+    <section id="directory">
+      <div class="directory-heading">
+        <div class="section-heading">
+          <h2>Dataset catalogue</h2>
+          <p>Search titles, publishers, coverage, formats and research topics.</p>
+        </div>
+        <div class="filters">
+          <input class="search" id="search" type="search" placeholder="Search the catalogue…" aria-label="Search datasets">
+          <select class="select" id="format-filter" aria-label="Filter by format">
+            <option value="">All formats</option><option value="csv">CSV</option><option value="xlsx">XLSX</option><option value="pdf">PDF</option><option value="microdata">Microdata</option>
+          </select>
+        </div>
+      </div>
+      <div class="results-line"><span id="result-count">Loading catalogue…</span><span>Open the publisher source for details</span></div>
+      <div class="dataset-list" id="dataset-list"></div>
+      <div class="empty" id="empty-state">No matching records. Try another search or select “All topics”.</div>
+      <p class="method-note">Licence and access labels reflect the information available from each source page when checked. Where a publisher does not state an open licence, the directory says so rather than assuming the data is free to redistribute. Always read the source terms before reuse.</p>
+    </section>
+    <section class="contribute" id="contribute">
+      <div><h2>Know a dataset we should include?</h2><p>Help improve the directory with a source link and accurate metadata.</p></div>
+      <a class="button primary" href="https://github.com/nikunjpanthi5/nepal-open-data-directory/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribution guide ↗</a>
+    </section>
   </main>
-  <footer><div class="wrap foot"><span>🇳🇵 Nepal Open Data Directory · Discover. Explore. Research. Build.</span><span>Maintained by <a href="https://github.com/nikunjpanthi5">Nikunja Panthi</a> · <a href="https://github.com/nikunjpanthi5/nepal-open-data-directory">Open source on GitHub ↗</a></span></div></footer>
+  <footer><div class="container footer-inner"><span>Nepal Open Data Directory · Community-maintained</span><span>Maintained by <a href="https://github.com/nikunjpanthi5">Nikunja Panthi</a> · <a href="https://github.com/nikunjpanthi5/nepal-open-data-directory">Source code ↗</a></span></div></footer>
   <script>
-    const list=document.getElementById('dataset-list'), search=document.getElementById('search'), count=document.getElementById('result-count'), total=document.getElementById('dataset-total'), empty=document.getElementById('empty-state'), none=document.getElementById('no-results');
+    const list=document.getElementById('dataset-list');
+    const search=document.getElementById('search');
+    const formatFilter=document.getElementById('format-filter');
+    const count=document.getElementById('result-count');
+    const total=document.getElementById('dataset-total');
+    const empty=document.getElementById('empty-state');
+    const categoryButtons=[...document.querySelectorAll('[data-category]')];
     let records=[];
+    let activeCategory='all';
+    const categoryNames={agriculture:'Agriculture',demographics:'People & demographics',economics:'Economics',education:'Education',healthcare:'Health',climate:'Climate', 'disaster-management':'Disaster risk',geospatial:'Geospatial',government:'Government',tourism:'Tourism','ai-ml-nlp':'AI, ML & language'};
     const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    function render(){const q=search.value.trim().toLowerCase();const rows=records.filter(d=>[d.title,d.description,d.publisher,d.category,d.format,d.geographic_coverage,d.temporal_coverage].join(' ').toLowerCase().includes(q));total.textContent=records.length;count.textContent=rows.length+' of '+records.length+' entries';empty.style.display=records.length?'none':'block';none.style.display=records.length&&rows.length===0?'block':'none';list.innerHTML=rows.map(d=>'<article class="dataset"><div><h3>'+esc(d.title)+'</h3><p>'+esc(d.description)+'</p><div class="meta"><span class="tag">'+esc(d.category)+'</span><span class="tag">'+esc(d.publisher)+'</span>'+(d.format?'<span class="tag">'+esc(d.format)+'</span>':'')+'<span class="tag">License: '+esc(d.license||'Unknown')+'</span></div></div><a class="dataset-link" href="'+esc(d.source_url)+'" target="_blank" rel="noopener noreferrer">View source ↗</a></article>').join('')}
+    function render(){
+      const q=search.value.trim().toLowerCase();
+      const fmt=formatFilter.value;
+      const rows=records.filter(d=>{
+        const hay=[d.title,d.description,d.publisher,d.category,d.format,d.geographic_coverage,d.temporal_coverage,d.license,(d.research_uses||[]).join(' ')].join(' ').toLowerCase();
+        return (activeCategory==='all'||d.category===activeCategory)&&(!q||hay.includes(q))&&(!fmt||String(d.format||'').toLowerCase().includes(fmt));
+      });
+      total.textContent=records.length;
+      document.getElementById('all-count').textContent=records.length;
+      document.querySelectorAll('[data-count]').forEach(el=>{el.textContent=records.filter(d=>d.category===el.dataset.count).length;});
+      count.textContent='Showing '+rows.length+' of '+records.length+' records';
+      empty.style.display=rows.length?'none':'block';
+      list.innerHTML=rows.map(d=>{
+        const category=categoryNames[d.category]||d.category;
+        return '<article class="dataset"><div><h3>'+esc(d.title)+'</h3><p>'+esc(d.description)+'</p><div class="dataset-meta"><span class="tag category-tag">'+esc(category)+'</span><span class="tag">'+esc(d.publisher)+'</span>'+(d.temporal_coverage?'<span class="tag">'+esc(d.temporal_coverage)+'</span>':'')+(d.format?'<span class="tag">'+esc(d.format)+'</span>':'')+'<span class="tag">Access: '+esc(d.license||'Not stated')+'</span></div></div><div class="dataset-side"><a class="source-link" href="'+esc(d.source_url)+'" target="_blank" rel="noopener noreferrer">View source ↗</a><span class="verified">Checked '+esc(d.last_verified||'')+'</span></div></article>';
+      }).join('');
+    }
+    categoryButtons.forEach(btn=>btn.addEventListener('click',()=>{
+      activeCategory=btn.dataset.category;
+      categoryButtons.forEach(b=>b.classList.toggle('active',b===btn));
+      render();
+    }));
     search.addEventListener('input',render);
-    fetch('./metadata/datasets.json').then(r=>{if(!r.ok)throw new Error('Catalogue unavailable');return r.json()}).then(data=>{records=Array.isArray(data)?data:[];render()}).catch(()=>{records=[];render();count.textContent='Catalogue unavailable'});
+    formatFilter.addEventListener('change',render);
+    fetch('./metadata/datasets.json').then(r=>{if(!r.ok)throw new Error('Catalogue unavailable');return r.json();}).then(data=>{records=Array.isArray(data)?data:[];render();}).catch(()=>{records=[];render();count.textContent='Catalogue could not be loaded';});
   </script>
 </body>
 </html>
