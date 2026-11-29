@@ -10,14 +10,16 @@
     "format": "CSV, PDF",
     "source_url": "https://data.nsonepal.gov.np/dataset/population-census-2021",
     "download_url": "https://censusresults.nsonepal.gov.np/downloads/census-dataset",
-    "license": "No open reuse licence confirmed; check publisher terms",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Population analysis",
       "Demographic modelling",
       "Local-level planning",
       "Migration and education research"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "No open reuse licence was confirmed in the reviewed metadata. Check the publisher's terms before reuse."
   },
   {
     "id": "nso-agriculture-census-2021-22",
@@ -29,14 +31,16 @@
     "temporal_coverage": "2021/22",
     "format": "CSV, PDF",
     "source_url": "https://data.nsonepal.gov.np/en/dataset/national-sample-census-of-agriculture-2022",
-    "license": "No licence provided on the source page",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Agricultural productivity research",
       "Land-use analysis",
       "Livestock statistics",
       "Food-system planning"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "The source page did not state a reuse licence in the reviewed metadata."
   },
   {
     "id": "nso-economic-census-2018",
@@ -48,14 +52,16 @@
     "temporal_coverage": "2018",
     "format": "CSV, XLSX, PDF",
     "source_url": "https://data.nsonepal.gov.np/en/dataset/nepal-economic-census-2018",
-    "license": "No licence provided on the source page",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Business demography",
       "Regional economic analysis",
       "Employment research",
       "Industry mapping"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "The source page did not state a reuse licence in the reviewed metadata."
   },
   {
     "id": "nso-national-accounts-2023-24",
@@ -67,14 +73,16 @@
     "temporal_coverage": "Fiscal year 2023/24; historical series included",
     "format": "PDF report",
     "source_url": "https://data.nsonepal.gov.np/dataset/c0f42a71-536a-401a-9652-74246b82035a/resource/79918796-1849-4756-abeb-64580ffd75a0/download/national_account_of_nepal_2023-249_national_report.pdf",
-    "license": "Copyright © 2024 NSO; no open reuse licence stated",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Macroeconomic analysis",
       "GDP trend analysis",
       "Provincial economic comparisons",
       "Economic forecasting"
-    ]
+    ],
+    "access_status": "Public report",
+    "access_notes": "Copyright notice is present; no open reuse licence was identified. Check publisher terms before reuse."
   },
   {
     "id": "nso-living-standards-survey-2022-23",
@@ -86,14 +94,16 @@
     "temporal_coverage": "July 2022–June 2023",
     "format": "Microdata and PDF documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/149",
-    "license": "Restricted access: NSO-premises use for statistical/research purposes; redistribution prohibited",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Poverty measurement",
       "Household welfare analysis",
       "Remittance research",
       "Labour and education research"
-    ]
+    ],
+    "access_status": "Restricted",
+    "access_notes": "The catalogue record describes access at NSO premises for statistical or research purposes and prohibits redistribution."
   },
   {
     "id": "nso-education-institution-survey-2023-24",
@@ -105,14 +115,16 @@
     "temporal_coverage": "Reference year FY 2080/81",
     "format": "Anonymized microdata and PDF documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/158",
-    "license": "Anonymized public-use data; follow NSO citation and use conditions",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Education access analysis",
       "Private education sector research",
       "Institutional finance",
       "Education workforce analysis"
-    ]
+    ],
+    "access_status": "Public-use",
+    "access_notes": "The catalogue describes anonymized public-use data; follow the NSO citation and use conditions."
   },
   {
     "id": "nso-mics-2024-25",
@@ -124,14 +136,16 @@
     "temporal_coverage": "December 2024–May 2025",
     "format": "Survey microdata and documentation",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/151",
-    "license": "Consult the catalogue access policy; no blanket open licence assumed",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Maternal and child health",
       "Nutrition research",
       "SDG monitoring",
       "WASH and education indicators"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "Consult the study catalogue for its current access policy. No blanket open licence is assumed."
   },
   {
     "id": "nso-climate-change-survey-2022",
@@ -143,13 +157,15 @@
     "temporal_coverage": "2022",
     "format": "Survey metadata and documentation; data access per catalogue",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/157",
-    "license": "Access and reuse terms must be checked in the catalogue",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Climate vulnerability research",
       "Adaptation planning",
       "Climate and livelihoods analysis"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "Check the study catalogue for data access and reuse terms."
   },
   {
     "id": "nso-hotel-restaurant-survey-2023-24",
@@ -161,13 +177,15 @@
     "temporal_coverage": "2023/24",
     "format": "Survey metadata and documentation; data access per catalogue",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/150",
-    "license": "Access and reuse terms must be checked in the catalogue",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Tourism-sector analysis",
       "Hospitality research",
       "Employment and business studies"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "Check the study catalogue for data access and reuse terms."
   },
   {
     "id": "nso-commercial-poultry-survey-2024-25",
@@ -179,13 +197,15 @@
     "temporal_coverage": "2024/25",
     "format": "Survey metadata and documentation; data access per catalogue",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/144",
-    "license": "Access and reuse terms must be checked in the catalogue",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Poultry-sector analysis",
       "Agricultural enterprise research",
       "Livestock value-chain studies"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "Check the study catalogue for data access and reuse terms."
   },
   {
     "id": "nso-distributive-trade-survey-2022",
@@ -197,13 +217,15 @@
     "temporal_coverage": "2022",
     "format": "Survey microdata and documentation; access per catalogue",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/132",
-    "license": "Access and reuse terms must be checked in the catalogue",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Retail and wholesale trade analysis",
       "Business activity research",
       "Distribution-sector studies"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "Check the study catalogue for data access and reuse terms."
   },
   {
     "id": "nso-commercial-livestock-survey-2021",
@@ -215,13 +237,15 @@
     "temporal_coverage": "2021",
     "format": "Survey microdata and documentation; access per catalogue",
     "source_url": "https://microdata.nsonepal.gov.np/index.php/catalog/111",
-    "license": "Access and reuse terms must be checked in the catalogue",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Livestock-sector analysis",
       "Agricultural enterprise research",
       "Animal production studies"
-    ]
+    ],
+    "access_status": "Unknown",
+    "access_notes": "Check the study catalogue for data access and reuse terms."
   },
   {
     "id": "nso-labour-force-survey-2017-18",
@@ -233,13 +257,15 @@
     "temporal_coverage": "2017/18",
     "format": "PDF report",
     "source_url": "https://data.nsonepal.gov.np/dataset/a095d482-4f68-4aec-809b-ae8041d3817c/resource/9f5e1585-2af7-4257-bb6b-59073b1da34f/download/labour-force-survey-2017_18.pdf",
-    "license": "Publisher terms should be checked before reuse",
+    "license": "Unknown",
     "last_verified": "2026-11-29",
     "research_uses": [
       "Labour-market analysis",
       "Unemployment research",
       "Employment policy",
       "Provincial comparisons"
-    ]
+    ],
+    "access_status": "Public report",
+    "access_notes": "Publisher terms should be checked before reuse."
   }
 ]
