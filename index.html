@@ -188,6 +188,7 @@
         <button class="category" type="button" data-category="tourism">Tourism <span class="category-count" data-count="tourism"></span></button>
         <button class="category" type="button" data-category="ai-ml-nlp">AI, ML &amp; language <span class="category-count" data-count="ai-ml-nlp"></span></button>
       </div>
+      <p class="method-note">Browse dedicated category pages: <a href="/datasets/agriculture/">Agriculture</a> · <a href="/datasets/demographics/">Demographics</a> · <a href="/datasets/economics/">Economics</a> · <a href="/datasets/education/">Education</a> · <a href="/datasets/healthcare/">Healthcare</a> · <a href="/datasets/climate/">Climate</a> · <a href="/datasets/disaster-management/">Disaster risk</a> · <a href="/datasets/geospatial/">Geospatial</a> · <a href="/datasets/government/">Government</a> · <a href="/datasets/tourism/">Tourism</a> · <a href="/datasets/ai-ml-nlp/">AI, ML &amp; language</a>.</p>
     </section>
     <section id="directory">
       <div class="directory-heading">
@@ -225,7 +226,7 @@
     let activeCategory='all';
     const categoryNames={agriculture:'Agriculture',demographics:'People & demographics',economics:'Economics',education:'Education',healthcare:'Health',climate:'Climate', 'disaster-management':'Disaster risk',geospatial:'Geospatial',government:'Government',tourism:'Tourism','ai-ml-nlp':'AI, ML & language'};
     const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const accessLabel=v=>{const x=String(v||'').toLowerCase();if(x.includes('restricted access'))return 'Restricted access';if(x.includes('public-use'))return 'Public-use terms';if(x.includes('no licence')||x.includes('no open reuse'))return 'Licence not stated';if(x.includes('copyright'))return 'Copyright applies';if(x.includes('check')||x.includes('consult'))return 'Check source terms';return 'Terms not stated';};
+    const accessLabel=v=>String(v||'Unknown');
     function render(){
       const q=search.value.trim().toLowerCase();
       const fmt=formatFilter.value;
@@ -240,7 +241,7 @@
       empty.style.display=rows.length?'none':'block';
       list.innerHTML=rows.map(d=>{
         const category=categoryNames[d.category]||d.category;
-        return '<article class="dataset"><div><h3>'+esc(d.title)+'</h3><p>'+esc(d.description)+'</p><div class="dataset-meta"><span class="tag category-tag">'+esc(category)+'</span><span class="tag">'+esc(d.publisher)+'</span>'+(d.temporal_coverage?'<span class="tag">'+esc(d.temporal_coverage)+'</span>':'')+(d.format?'<span class="tag">'+esc(d.format)+'</span>':'')+'<span class="tag">Access: '+esc(accessLabel(d.license))+'</span></div></div><div class="dataset-side"><a class="source-link" href="'+esc(d.source_url)+'" target="_blank" rel="noopener noreferrer">View source ↗</a><span class="verified">Checked '+esc(d.last_verified||'')+'</span></div></article>';
+        return '<article class="dataset"><div><h3>'+esc(d.title)+'</h3><p>'+esc(d.description)+'</p><div class="dataset-meta"><span class="tag category-tag">'+esc(category)+'</span><span class="tag">'+esc(d.publisher)+'</span>'+(d.geographic_coverage?'<span class="tag">'+esc(d.geographic_coverage)+'</span>':'')+(d.temporal_coverage?'<span class="tag">'+esc(d.temporal_coverage)+'</span>':'')+(d.format?'<span class="tag">'+esc(d.format)+'</span>':'')+'<span class="tag">Access: '+esc(accessLabel(d.access_status))+'</span></div></div><div class="dataset-side"><a class="source-link" href="'+esc(d.source_url)+'" target="_blank" rel="noopener noreferrer">Publisher ↗</a>'+(d.download_url?'<a class="source-link" href="'+esc(d.download_url)+'" target="_blank" rel="noopener noreferrer">Access resource ↗</a>':'')+'<span class="verified">Checked '+esc(d.last_verified||'')+'</span></div></article>';
       }).join('');
     }
     categoryButtons.forEach(btn=>btn.addEventListener('click',()=>{
