@@ -6,6 +6,10 @@ on:
     paths:
       - "index.html"
       - "metadata/**"
+      - "datasets/**"
+      - "scripts/**"
+      - "sitemap.xml"
+      - "robots.txt"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -22,11 +26,21 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: \${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependency
+        run: python -m pip install jsonschema
+      - name: Validate catalogue
+        run: python scripts/validate_metadata.py
+      - name: Generate category pages and sitemap
+        run: python scripts/generate_category_pages.py
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload website
