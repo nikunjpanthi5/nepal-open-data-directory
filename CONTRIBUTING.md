@@ -13,12 +13,12 @@ Thank you for helping improve the Nepal Open Data Directory. Contributions can i
 
 ## Add a dataset
 
-1. Choose the closest category under `datasets/`.
+1. Choose the closest category under `datasets/`. The live HTML category pages are generated from `metadata/datasets.json`; do not edit generated HTML by hand.
 2. Add a concise entry using the template below.
 3. Add the same record to `metadata/datasets.csv` and `metadata/datasets.json`.
 4. Use the original publisher's page as the source URL.
 5. Add a direct download URL only when one is provided by the publisher.
-6. Include geographic coverage, time period, format, license and last-verified date when known.
+6. Include geographic coverage, time period, format, exact license (or `Unknown`), access status, access notes and last-verified date when known.
 7. Run the metadata validator: `python scripts/validate_metadata.py`.
 8. Open a pull request explaining what you added and where the information came from.
 
