@@ -2,8 +2,9 @@
 
 Health facilities, disease surveillance, health services, mortality, nutrition and public-health indicators for Nepal.
 
-## Current status
-No entries have been reviewed and published yet.
+## Catalogue
+
+Browse the current reviewed records on the [healthcare category page](https://data.nikunjapanthi.com.np/datasets/healthcare/). The live page is generated from `metadata/datasets.json`.
 
 Investigate the Ministry of Health and Population, Department of Health Services and reputable health research repositories. Never upload identifiable patient or sensitive health information.
 
