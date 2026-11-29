@@ -2,8 +2,9 @@
 
 Tourist arrivals, destinations, trekking routes, accommodation, heritage sites and tourism indicators for Nepal.
 
-## Current status
-No entries have been reviewed and published yet.
+## Catalogue
+
+Browse the current reviewed records on the [tourism category page](https://data.nikunjapanthi.com.np/datasets/tourism/). The live page is generated from `metadata/datasets.json`.
 
 Investigate Nepal Tourism Board, Department of Immigration and official tourism statistics. Record period, units, geographic coverage and definitions.
 
