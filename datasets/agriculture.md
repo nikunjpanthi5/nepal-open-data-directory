@@ -2,7 +2,7 @@
 
 Crops, livestock, land use, irrigation, food systems and agricultural statistics for Nepal.
 
-## Discovery leads from Open Data Nepal
+## Additional discovery leads from Open Data Nepal
 
 The titles below were found in the [Open Data Nepal agriculture collection](https://opendatanepal.com/dataset?groups=agriculture). They are **discovery leads, not fully reviewed directory entries**. Verify each original publisher page, resource URL, metadata and license before creating a formal catalogue record.
 
