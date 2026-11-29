@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse Nepal datasets by topic, including agriculture, demographics, economics, education, healthcare, climate, tourism and more. Find source links and access information.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://data.nikunjapanthi.com.np/datasets/">
+<meta name="theme-color" content="#173d32">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Browse Nepal Datasets by Topic | Nepal Open Data Directory">
+<meta property="og:description" content="Explore source-linked Nepal datasets across research categories.">
+<meta property="og:url" content="https://data.nikunjapanthi.com.np/datasets/">
+<title>Browse Nepal Datasets by Topic | Nepal Open Data Directory</title>
+<style>
+:root{--ink:#1d2925;--muted:#66736d;--green:#214f40;--line:#e3e8e4;--paper:#f7f8f6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}.wrap{width:min(940px,calc(100% - 36px));margin:auto}
+nav{padding:18px 0}a{color:var(--green)}nav a{text-decoration:none;font-weight:700}
+main{padding:54px 0 76px}.eyebrow{color:var(--green);font-size:11px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.1;letter-spacing:-.045em;margin:9px 0}
+.intro{max-width:720px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:30px 0}
+.card{display:block;padding:19px 20px;background:#fff;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:#9bb6a4;background:#fbfdfb}.card h2{font-size:17px;margin:0 0 5px}.card p{margin:0;color:var(--muted);font-size:13px}
+.count{display:block;margin-top:12px;color:var(--green);font-size:11px;font-weight:700}
+.note{padding:17px 19px;background:#eef3ef;border-left:3px solid var(--green);color:#53635a;font-size:12px}
+footer{padding:22px 0;background:#173d32;color:#e5eee8;font-size:12px}footer a{color:#fff}
+@media(max-width:600px){.grid{grid-template-columns:1fr}main{padding-top:38px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a href="/">← Nepal Open Data Directory</a></nav></div></header>
+<main class="wrap">
+<p class="eyebrow">Explore the catalogue</p>
+<h1>Browse Nepal datasets</h1>
+<p class="intro">Explore a curated directory of Nepal-related datasets, official statistics and research resources. Choose a topic to see catalogue records, original publishers, geographic and time coverage, formats, and known access conditions.</p>
+<section class="grid" aria-label="Dataset categories">
+<a class="card" href="/datasets/agriculture/"><h2>Agriculture</h2><p>Crops, livestock, land use, irrigation and food systems.</p><span class="count" data-category="agriculture">Browse agriculture datasets →</span></a>
+<a class="card" href="/datasets/demographics/"><h2>People &amp; demographics</h2><p>Census, population, households, migration and social indicators.</p><span class="count" data-category="demographics">Browse demographics datasets →</span></a>
+<a class="card" href="/datasets/economics/"><h2>Economics</h2><p>GDP, prices, trade, employment, remittances and public finance.</p><span class="count" data-category="economics">Browse economics datasets →</span></a>
+<a class="card" href="/datasets/education/"><h2>Education</h2><p>Schools, universities, enrolment, literacy and education outcomes.</p><span class="count" data-category="education">Browse education datasets →</span></a>
+<a class="card" href="/datasets/healthcare/"><h2>Healthcare</h2><p>Health facilities, services, disease, mortality and nutrition.</p><span class="count" data-category="healthcare">Browse healthcare datasets →</span></a>
+<a class="card" href="/datasets/climate/"><h2>Climate</h2><p>Weather, rainfall, temperature, hydrology and environment.</p><span class="count" data-category="climate">Browse climate datasets →</span></a>
+<a class="card" href="/datasets/disaster-management/"><h2>Disaster management</h2><p>Earthquakes, floods, landslides, exposure and disaster risk.</p><span class="count" data-category="disaster-management">Browse disaster datasets →</span></a>
+<a class="card" href="/datasets/geospatial/"><h2>Geospatial</h2><p>Administrative boundaries, GIS layers, elevation, roads and maps.</p><span class="count" data-category="geospatial">Browse geospatial datasets →</span></a>
+<a class="card" href="/datasets/government/"><h2>Government</h2><p>Budgets, public expenditure, policies and public services.</p><span class="count" data-category="government">Browse government datasets →</span></a>
+<a class="card" href="/datasets/tourism/"><h2>Tourism</h2><p>Tourist arrivals, destinations, trekking and hospitality.</p><span class="count" data-category="tourism">Browse tourism datasets →</span></a>
+<a class="card" href="/datasets/ai-ml-nlp/"><h2>AI, machine learning &amp; Nepali NLP</h2><p>Nepali text, speech, OCR, images and machine-learning resources.</p><span class="count" data-category="ai-ml-nlp">Browse AI/ML datasets →</span></a>
+</section>
+<p class="note">This directory points to original publishers. Public access does not automatically mean a dataset is openly licensed or may be redistributed. Check each publisher's terms before reuse.</p>
+</main>
+<footer><div class="wrap">Nepal Open Data Directory · <a href="https://github.com/nikunjpanthi5/nepal-open-data-directory">Contribute or report a correction</a></div></footer>
+<script>
+fetch('/metadata/datasets.json').then(r=>{if(!r.ok)throw new Error('Catalogue unavailable');return r.json()}).then(rows=>{
+document.querySelectorAll('[data-category]').forEach(el=>{
+const n=rows.filter(d=>d.category===el.dataset.category).length;
+el.textContent=n+' catalogue record'+(n===1?'':'s')+' · View category →';
+});
+}).catch(()=>{});
+</script>
+</body>
+</html>
