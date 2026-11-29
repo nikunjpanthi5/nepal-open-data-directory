@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nikunjpanthi5.github.io/nepal-open-data-directory/sitemap.xml
+Sitemap: https://data.nikunjapanthi.com.np/sitemap.xml
