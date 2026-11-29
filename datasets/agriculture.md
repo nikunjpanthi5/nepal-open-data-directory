@@ -2,6 +2,8 @@
 
 Crops, livestock, land use, irrigation, food systems and agricultural statistics for Nepal.
 
+Browse the current reviewed records on the [live agriculture category page](https://data.nikunjapanthi.com.np/datasets/agriculture/). This page is generated from the machine-readable catalogue. The discovery leads below are additional candidates, not reviewed catalogue entries.
+
 ## Additional discovery leads from Open Data Nepal
 
 The titles below were found in the [Open Data Nepal agriculture collection](https://opendatanepal.com/dataset?groups=agriculture). They are **discovery leads, not fully reviewed directory entries**. Verify each original publisher page, resource URL, metadata and license before creating a formal catalogue record.
