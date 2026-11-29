@@ -50,7 +50,7 @@ def render_record(record):
 def main():
     records = json.loads(CATALOGUE.read_text(encoding="utf-8"))
     ROOT.joinpath("datasets").mkdir(exist_ok=True)
-    sitemap_urls = [BASE + "/"]
+    sitemap_urls = [BASE + "/", BASE + "/datasets/"]
     for slug, (title, description) in CATEGORIES.items():
         selected = [r for r in records if r.get("category") == slug]
         page_title = f"{title} | Nepal Open Data Directory"
