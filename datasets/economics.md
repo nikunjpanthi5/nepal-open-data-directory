@@ -2,8 +2,9 @@
 
 GDP, inflation, prices, trade, employment, remittances, public finance, banking and economic indicators for Nepal.
 
-## Current status
-No entries have been reviewed and published yet.
+## Catalogue
+
+Browse the current reviewed records on the [economics category page](https://data.nikunjapanthi.com.np/datasets/economics/). The live page is generated from `metadata/datasets.json`.
 
 Potential official sources include Nepal Rastra Bank, the National Statistics Office, Ministry of Finance and Department of Customs. Record units, base years and revisions.
 
