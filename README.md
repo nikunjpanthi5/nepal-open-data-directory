@@ -2,91 +2,77 @@
 
 **Discover. Explore. Research. Build.**
 
-A community-maintained index of datasets, APIs, and research data resources about Nepal.
+A community-maintained directory for discovering datasets, APIs, and research data resources about Nepal.
 
-The goal is simple: make Nepal-related data easier to discover, assess, cite, and reuse for education, public-interest research, data science, and innovation.
+**[Browse the directory](https://nikunjpanthi5.github.io/nepal-open-data-directory/)** · **[Explore the repository](https://github.com/nikunjpanthi5/nepal-open-data-directory)** · **[Contribute](CONTRIBUTING.md)**
 
-> **Status:** This directory is being built. Entries are added as they are reviewed; an empty category means that no entry has been published there yet. Always confirm availability and reuse terms at the original source.
+> This project is an index, not a data publisher. We prioritize original sources, transparent licensing, useful metadata, and links that help people find and assess Nepal-related data. We do not mirror third-party datasets unless redistribution is permitted.
 
-## Explore
+## Explore the directory
 
-| Topic | What you can find |
+| Category | Discover |
 |---|---|
-| [Agriculture](datasets/agriculture.md) | Crops, livestock, land use, irrigation, food and agricultural statistics |
-| [Demographics](datasets/demographics.md) | Census, population, households, migration and social indicators |
-| [Economics](datasets/economics.md) | GDP, prices, trade, employment, finance and economic indicators |
-| [Education](datasets/education.md) | Schools, higher education, literacy, enrolment and examinations |
-| [Healthcare](datasets/healthcare.md) | Health facilities, public health, services and health indicators |
-| [Climate](datasets/climate.md) | Weather, rainfall, temperature, climate and hydrology |
-| [Disaster management](datasets/disaster-management.md) | Earthquakes, floods, landslides, exposure and risk |
-| [Geospatial](datasets/geospatial.md) | Administrative boundaries, maps, GIS layers, roads and locations |
-| [Government](datasets/government.md) | Public services, budgets, policies and administrative information |
-| [Tourism](datasets/tourism.md) | Visitor statistics, destinations, trekking and tourism indicators |
-| [AI, ML and NLP](datasets/ai-ml-nlp.md) | Nepali text, speech, OCR, image and machine-learning datasets |
+| [🌾 Agriculture](datasets/agriculture.md) | Crops, livestock, land use, irrigation and food systems |
+| [👥 Demographics](datasets/demographics.md) | Census, population, households and migration |
+| [📈 Economics](datasets/economics.md) | GDP, prices, trade, employment and finance |
+| [🎓 Education](datasets/education.md) | Schools, universities, literacy and enrolment |
+| [🏥 Healthcare](datasets/healthcare.md) | Health facilities, services and public-health indicators |
+| [🌦️ Climate](datasets/climate.md) | Weather, rainfall, temperature and hydrology |
+| [⛰️ Disaster management](datasets/disaster-management.md) | Earthquakes, floods, landslides and risk |
+| [🗺️ Geospatial](datasets/geospatial.md) | Administrative boundaries, maps, roads and GIS |
+| [🏛️ Government](datasets/government.md) | Public services, budgets, policies and administration |
+| [🏔️ Tourism](datasets/tourism.md) | Visitors, destinations, trekking and tourism indicators |
+| [🤖 AI, ML and Nepali NLP](datasets/ai-ml-nlp.md) | Nepali text, speech, OCR, images and ML resources |
 
-### Other resources
+## Machine-readable catalogue
 
-- [APIs directory](apis/README.md) — data APIs and developer access.
-- [Research resources](research/README.md) — repositories, benchmarks and research-oriented data.
-- [Machine-readable catalogue](metadata/datasets.csv) — CSV catalogue for scripts and analysis.
-- [JSON catalogue](metadata/datasets.json) — structured dataset records.
-- [Metadata schema](metadata/schema.json) — required and recommended fields.
+The directory keeps dataset metadata separate from the original data files. This makes it easier to search, validate, reuse, and build tools on top of the catalogue.
 
-## What belongs in this directory?
+- **[JSON catalogue](metadata/datasets.json)** — structured records for applications and analysis.
+- **[CSV catalogue](metadata/datasets.csv)** — spreadsheet-friendly catalogue.
+- **[Metadata schema](metadata/schema.json)** — record structure and required fields.
+- **[Metadata guide](metadata/README.md)** — how the catalogue is organized.
+- **[API directory](apis/README.md)** — documented data APIs.
+- **[Research resources](research/README.md)** — repositories, benchmarks and research collections.
 
-We include resources that are about Nepal or are useful for Nepal-focused work, including:
+## What makes a good entry?
 
-- Official statistics and government data.
-- Research datasets from universities and institutions.
-- Geospatial, environmental, economic and social data.
-- Nepali language, speech, OCR and other AI/ML resources.
-- APIs that provide documented access to relevant data.
+Each reviewed record should include:
 
-This is an **index and discovery project**, not the original publisher or data owner. Where redistribution is permitted and useful, files may be included in the repository with clear attribution. Otherwise, entries should link to the original source.
+- Dataset title and a clear, factual description.
+- Original publisher and canonical source page.
+- Category, geographic coverage and temporal coverage.
+- Available format and direct access link, when provided.
+- Exact license or **Unknown** when the terms cannot be confirmed.
+- Date the source and metadata were last verified.
 
-## Dataset quality and metadata
+A public download link does not automatically mean a dataset is openly licensed. Always check the publisher's terms before copying, modifying, or redistributing data.
 
-Each entry should include as many of these fields as the source supports:
+## Contribute
 
-| Field | Purpose |
-|---|---|
-| Title and description | Identify the resource and explain its contents |
-| Publisher | Credit the organization or research group |
-| Category | Make the resource discoverable |
-| Geographic and temporal coverage | Explain where and when the data applies |
-| Format | CSV, XLSX, JSON, PDF, GeoJSON, API, etc. |
-| Original source URL | Link to the publisher's page |
-| Download or access URL | Link to the file or API, when available |
-| License | State the actual reuse terms; use **Unknown** if not stated |
-| Last verified | Record when the link and metadata were checked |
+Students, researchers, developers, institutions and data enthusiasts are welcome.
 
-Do not infer that a dataset is openly licensed merely because it can be downloaded. Check the original terms before copying, modifying, or redistributing it.
+1. Find a Nepal-related dataset, API or research resource.
+2. Verify the original source and publisher.
+3. Record its metadata and licensing accurately.
+4. Add it to the relevant category page and JSON/CSV catalogue.
+5. Run the metadata validator and open a pull request.
 
-## Contributing
-
-Contributions are welcome from students, researchers, developers, public institutions and anyone who can improve the directory.
-
-1. Find a Nepal-related dataset or API from a credible source.
-2. Check that the link works and record the original publisher.
-3. Read the license or terms of use. If unclear, write **Unknown** and link to the terms page.
-4. Add the entry to the relevant category page and the machine-readable catalogue.
-5. Follow the [contribution guidelines](CONTRIBUTING.md).
-
-Please do not commit private, personal, confidential, or unlawfully obtained data. Do not upload third-party files unless redistribution is permitted.
+Read the **[contribution guide](CONTRIBUTING.md)** before submitting. Please do not upload private, confidential, personal, or unlawfully obtained data.
 
 ## Project principles
 
-- **Source-first:** credit the original publisher and link to the canonical source.
-- **Transparent licensing:** never guess or silently replace a license.
-- **Useful metadata:** prefer accurate, complete records over large unverified lists.
-- **Reproducibility:** keep metadata structured and consistent.
-- **Community-led:** welcome corrections, additions and link checks.
+- **Source-first:** link to and credit the original publisher.
+- **License-aware:** never guess reuse permissions.
+- **Quality over quantity:** prefer verified records over unreviewed lists.
+- **Reproducible:** maintain consistent, machine-readable metadata.
+- **Community-led:** welcome corrections, additions and improvements.
 
 ## Maintainer
 
 Maintained by [Nikunja Panthi](https://github.com/nikunjpanthi5).
 
-If this directory is useful, consider starring the repository, reporting a broken link, or contributing a verified resource.
+If this directory is useful, please ⭐ star the repository, share it with fellow researchers, or contribute a verified resource.
 
 ---
 
