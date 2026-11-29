@@ -4,7 +4,7 @@
 
 A community-maintained directory for discovering datasets, APIs, and research data resources about Nepal.
 
-**[Browse the directory](https://nikunjpanthi5.github.io/nepal-open-data-directory/)** · **[Explore the repository](https://github.com/nikunjpanthi5/nepal-open-data-directory)** · **[Contribute](CONTRIBUTING.md)**
+**[Browse the directory](https://data.nikunjapanthi.com.np/)** · **[Explore the repository](https://github.com/nikunjpanthi5/nepal-open-data-directory)** · **[Contribute](CONTRIBUTING.md)**
 
 > This project is an index, not a data publisher. We prioritize original sources, transparent licensing, useful metadata, and links that help people find and assess Nepal-related data. We do not mirror third-party datasets unless redistribution is permitted.
 
